@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Hermetic Workbook — Distillation Press</title>
-<meta name="description" content="The Hermetic Workbook by Lyle Pierce Drake. How to use the seven hermetic principles. Distillation Press, Vancouver BC.">
+<meta name="description" content="The Hermetic Workbook by Lyle Pierce Drake. How to use the seven hermetic principles as a daily practice. Distillation Press, Vancouver BC.">
 <meta property="og:title" content="The Hermetic Workbook — Distillation Press">
 <meta property="og:description" content="How to use the seven hermetic principles. Seven Principles. One Practice. Measurable Change.">
 <meta property="og:type" content="book">
@@ -117,7 +117,6 @@
     position: absolute; inset: 0;
     background: linear-gradient(160deg, #d9722a 0%, #5a2a0a 100%);
   }
-  /* Seven dots on cover */
   .cover-dots {
     position: absolute;
     top: 38%; left: 1.2rem; right: 1.2rem;
@@ -161,9 +160,20 @@
   section + section { border-top: 1px solid var(--rule); }
   .section-label { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); text-transform: uppercase; margin-bottom: 2rem; }
 
-  .excerpt-block { border-left: 2px solid var(--slate); padding-left: 2rem; max-width: 60ch; }
-  .excerpt-block p { font-family: var(--f-display); font-style: italic; font-weight: 300; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.7; color: var(--ink); }
-  .excerpt-attribution { margin-top: 1rem; font-size: 0.75rem; color: var(--mid); letter-spacing: 0.06em; }
+  .prose { max-width: 62ch; }
+  .prose p { font-size: 1rem; color: var(--mid); line-height: 1.8; }
+  .prose p + p { margin-top: 1em; }
+  .prose em { color: var(--ink); }
+
+  .points-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2rem; }
+  .point h3 { font-family: var(--f-display); font-weight: 400; font-size: 1.15rem; color: var(--ink); margin-bottom: 0.5rem; }
+  .point p { font-size: 0.9rem; color: var(--mid); line-height: 1.7; }
+
+  .principles-list { list-style: none; border-top: 1px solid var(--rule); max-width: 62ch; }
+  .principles-list li { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  .principles-list .p-name { font-family: var(--f-display); font-size: 1.1rem; color: var(--ink); }
+  .principles-list .p-tool { font-size: 0.92rem; color: var(--mid); line-height: 1.6; }
+  .principles-list .p-tool strong { color: var(--accent); font-weight: 500; }
 
   .pull-quote { background: var(--slate-lt); padding: 2rem 2.5rem; border-radius: 2px; max-width: 58ch; border-left: 2px solid var(--slate); }
   .pull-quote p { font-family: var(--f-display); font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 400; font-style: italic; color: var(--ink); line-height: 1.6; margin-bottom: 0.75rem; }
@@ -184,23 +194,21 @@
   }
   .footer-name { font-family: var(--f-display); font-size: 0.95rem; color: var(--ink); }
   .footer-copy { font-size: 0.75rem; color: var(--mid); }
+  .footer-back { font-size: 0.75rem; color: var(--mid); text-decoration: none; }
+  .footer-back:hover { color: var(--accent); }
 
   @media (max-width: 520px) {
     .book-hero { padding-block: 3rem 2.5rem; }
-    section { padding-block: 3rem; }
-    .excerpt-block { padding-left: 1.25rem; }
+    section { padding-block: 2.5rem; }
     .pull-quote { padding: 1.5rem; }
+    .principles-list li { grid-template-columns: 1fr; gap: 0.25rem; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .buy-buttons { flex-direction: column; }
+    .buy-btn { width: 100%; text-align: center; }
+    body { font-size: 1.0625rem; font-weight: 400; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; }
-  }
-  @media (max-width: 520px) {
-    body { font-size: 1.0625rem; font-weight: 400; }
-    .book-description { font-weight: 400; }
-    .buy-buttons { flex-direction: column; }
-    .buy-btn { width: 100%; text-align: center; }
-    section { padding-block: 2.5rem; }
-    .reviews-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -271,23 +279,87 @@
   </div>
 </header>
 
-<!-- Excerpt -->
+<!-- What it is -->
 <section>
   <div class="inner">
-    <p class="section-label">A first look</p>
-    <div class="excerpt-block">
-      <p>Add a passage here when ready. Something that shows the reader how the principles are put into practice.</p>
-      <div class="excerpt-attribution">— The Hermetic Workbook</div>
+    <p class="section-label">What it is</p>
+    <div class="prose">
+      <p>The Hermetic Workbook takes the seven principles of <em>The Kybalion</em> — the 1908 text that distilled centuries of Hermetic philosophy from the Emerald Tablet and the Corpus Hermeticum — and turns them from abstract spiritual ideas into a concrete daily practice.</p>
+      <p>Each principle gets one chapter, and each chapter pairs the old idea with a specific, repeatable exercise built around an original framework the book calls the Forge Method: using focused attention and deliberate writing to work through your own thoughts, patterns, moods, and decisions the way a blacksmith works metal — heating it, striking it, shaping it into something usable.</p>
     </div>
   </div>
 </section>
 
-<!-- Pull quote -->
+<!-- Why this book was written -->
+<section>
+  <div class="inner">
+    <p class="section-label">Why this book was written</p>
+    <div class="prose">
+      <p>Most books on Hermetic and esoteric philosophy are either too mystical to act on or too academic to enjoy. This one was written to close that gap: a practical self-improvement system that asks for a practice, not a belief.</p>
+    </div>
+    <div class="points-grid" style="margin-top: 3rem;">
+      <div class="point">
+        <h3>Practical, not a belief system</h3>
+        <p>You don't need to accept any of it as cosmic truth for the exercises to work.</p>
+      </div>
+      <div class="point">
+        <h3>A workbook, not a lecture</h3>
+        <p>Readers finish each chapter with something they actually did, not just something they read.</p>
+      </div>
+      <div class="point">
+        <h3>For newcomers and Kybalion readers alike</h3>
+        <p>Built for someone brand new to the material, and for someone who already knows The Kybalion and wants to know what to do with it.</p>
+      </div>
+      <div class="point">
+        <h3>A habit, not a one-off read</h3>
+        <p>A five-minute-a-day structure keeps the practice going long after the first read.</p>
+      </div>
+      <div class="point">
+        <h3>Honest about its limits</h3>
+        <p>A clear, compassionate section on the limits of self-help work and when to seek outside support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Who it's for -->
+<section>
+  <div class="inner">
+    <p class="section-label">Who it's for</p>
+    <div class="prose">
+      <p>Readers who are curious about Hermetic or esoteric philosophy and want a practical system they can use in daily life. If you've found most books on the subject either too mystical to act on or too academic to enjoy, this one is for you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- What readers get -->
+<section>
+  <div class="inner">
+    <p class="section-label">What readers get</p>
+    <div class="prose" style="margin-bottom: 2.5rem;">
+      <p>Each of the seven chapters delivers one specific tool, a worked example showing it in action, and a fill-in exercise the reader completes directly in the book.</p>
+    </div>
+    <ul class="principles-list">
+      <li><span class="p-name">Mentalism</span><span class="p-tool"><strong>The Thought Audit</strong> — catching and examining a reactive thought before it runs the day</span></li>
+      <li><span class="p-name">Correspondence</span><span class="p-tool"><strong>The Pattern Map</strong> — spotting the same stuck shape repeating across different parts of life</span></li>
+      <li><span class="p-name">Vibration</span><span class="p-tool"><strong>The State-Shift Protocol</strong> — changing a mood or energy state by changing its inputs</span></li>
+      <li><span class="p-name">Polarity</span><span class="p-tool"><strong>The Pole Slide</strong> — loosening an all-or-nothing judgment by arguing its opposite and finding the middle</span></li>
+      <li><span class="p-name">Rhythm</span><span class="p-tool"><strong>The Rhythm Map</strong> — working with natural cycles of energy instead of fighting them</span></li>
+      <li><span class="p-name">Cause and Effect</span><span class="p-tool"><strong>The Cause Card</strong> — setting one deliberate, specific action instead of hoping for an outcome</span></li>
+      <li><span class="p-name">Gender</span><span class="p-tool"><strong>Seed and Soil</strong> — balancing the initiating and the sustaining work any project needs</span></li>
+    </ul>
+    <div class="prose" style="margin-top: 2.5rem;">
+      <p>Later chapters show how to chain all seven into a single twenty-minute Full Forge Session, how to keep the practice going with a five-minutes-a-day habit, and a Toolkit of tear-out reference sheets for ongoing use.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pitch -->
 <section style="background: var(--bg-alt); margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline: max(16px, env(safe-area-inset-left, 0px));">
   <div class="inner">
-    <p class="section-label">On the work</p>
+    <p class="section-label">In one line</p>
     <div class="pull-quote">
-      <p>Seven Principles. One Practice. Measurable Change.</p>
+      <p>It's a hands-on workbook, not a philosophy lecture.</p>
       <cite>— Distillation Press</cite>
     </div>
   </div>
@@ -313,7 +385,7 @@
 <footer>
   <div class="footer-inner">
     <span class="footer-name">Distillation Press</span>
-    <a href="index.html" style="font-size:0.75rem; color:var(--mid); text-decoration:none;">← Back to all books</a>
+    <a class="footer-back" href="index.html">← Back to all books</a>
     <span class="footer-copy">Vancouver, BC &nbsp;·&nbsp; Independent Publishing</span>
   </div>
 </footer>
