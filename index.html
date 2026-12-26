@@ -336,6 +336,16 @@
   }
   .cover-mark-ripple span:nth-child(2) { inset: -28%; border-color: rgba(255,255,255,0.1); }
   .cover-mark-ripple span:nth-child(3) { inset: -60%; border-color: rgba(255,255,255,0.05); }
+  /* Hermetic Workbook: seven dots */
+  .cover-mark-seven {
+    position: absolute;
+    top: 38%; left: 1.2rem; right: 1.2rem;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .cover-mark-seven span {
+    display: block; width: 6px; height: 6px; border-radius: 50%;
+    background: rgba(255,255,255,0.4);
+  }
 
   .book-meta {
     padding-top: 1rem;
@@ -630,6 +640,36 @@
     <p class="section-label">Published Works</p>
     <div class="books-grid">
 
+      <!-- The Hermetic Workbook -->
+      <article class="book-card">
+        <a class="book-cover-link" href="hermetic-workbook.html" aria-label="Learn more about The Hermetic Workbook">
+          <div class="book-cover">
+            <div class="cover-art">
+              <div class="cover-art-bg" style="background: linear-gradient(160deg, #d9722a 0%, #5a2a0a 100%);"></div>
+              <div class="cover-mark-seven"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="cover-art-rule"></div>
+              <div class="cover-art-title">The Hermetic Workbook</div>
+              <div class="cover-art-author">Lyle Pierce Drake</div>
+            </div>
+          </div>
+        </a>
+        <div class="book-meta">
+          <div class="book-title">The Hermetic Workbook</div>
+          <div class="book-author">Lyle Pierce Drake</div>
+          <p class="book-desc">How to use the seven hermetic principles. Based on The Kybalion, the Emerald Tablet, and the Corpus Hermeticum.</p>
+          <a class="book-cta" href="hermetic-workbook.html">Learn more</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="forthcoming">
+  <div class="inner">
+    <p class="section-label">Forthcoming</p>
+    <div class="books-grid">
+
       <!-- Book 1: Behind The Curtain -->
       <article class="book-card">
         <a class="book-cover-link" href="behind-the-curtain.html" aria-label="Learn more about Behind The Curtain">
@@ -646,7 +686,7 @@
         </a>
         <div class="book-meta">
           <div class="book-title">Behind The Curtain</div>
-          <div class="book-author">Distillation Press, 2024</div>
+          <div class="book-author">Distillation Press — Forthcoming</div>
           <p class="book-desc">A frank look at the machinery behind the scenes — the decisions, the doubts, and the discipline that go into making something worth keeping.</p>
           <a class="book-cta" href="behind-the-curtain.html">Learn more</a>
         </div>

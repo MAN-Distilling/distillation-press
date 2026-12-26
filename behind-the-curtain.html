@@ -153,6 +153,17 @@
   }
   .book-description p + p { margin-top: 1em; }
 
+  /* Coming soon band */
+  .coming-soon-band {
+    background: var(--accent-lt); border: 1px solid var(--accent);
+    padding: 0.5rem 1rem; margin-bottom: 1.2rem; display: inline-block;
+  }
+  .coming-soon-band span {
+    font-size: 0.72rem; font-weight: 500;
+    letter-spacing: 0.14em; color: var(--accent);
+    text-transform: uppercase;
+  }
+
   /* Buy buttons */
   .buy-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
   .buy-btn {
@@ -333,15 +344,12 @@
       </div>
     </div>
     <div class="book-info">
-      <p class="book-eyebrow">Distillation Press</p>
+      <p class="book-eyebrow">Distillation Press — Forthcoming</p>
+      <div class="coming-soon-band"><span>Coming Soon</span></div>
       <h1 class="book-title-large">Behind The <em>Curtain</em></h1>
       <div class="book-description">
         <p>A frank look at the machinery behind the scenes — the decisions, the doubts, and the discipline that go into making something worth keeping.</p>
         <p>Add your full book description here. This is where you tell the reader what the book is about, what it asks of them, and why it exists. Keep it honest. Keep it in the voice of the press.</p>
-      </div>
-      <div class="buy-links">
-        <a class="buy-btn" href="#" target="_blank" rel="noopener">Order Print Copy</a>
-        <a class="buy-btn buy-btn-outline" href="#" target="_blank" rel="noopener">Digital Edition</a>
       </div>
       <form class="notify-form" name="notify-behind-the-curtain" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
         <input type="hidden" name="form-name" value="notify-behind-the-curtain">
@@ -352,7 +360,7 @@
       <p id="btcSuccess" style="display:none;font-size:.85rem;color:var(--mid);padding-top:.25rem;">You're on the list.</p>
       <div class="book-meta-line">
         Published by Distillation Press &nbsp;·&nbsp; Vancouver, BC<br>
-        Format: Print / Digital &nbsp;·&nbsp; Available worldwide
+        Format: Print / Digital &nbsp;·&nbsp; Status: In progress
       </div>
     </div>
   </div>
