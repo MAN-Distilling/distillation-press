@@ -137,6 +137,16 @@
   .cover-placeholder-author { position: relative; font-size: 0.65rem; letter-spacing: 0.1em; color: rgba(255,255,255,0.65); font-family: var(--f-body); }
 
   .book-info { display: flex; flex-direction: column; gap: 0; }
+  /* Coming soon band */
+  .coming-soon-band {
+    background: var(--accent-lt); border: 1px solid var(--accent);
+    padding: 0.5rem 1rem; margin-bottom: 1.2rem; display: inline-block;
+  }
+  .coming-soon-band span {
+    font-size: 0.72rem; font-weight: 500;
+    letter-spacing: 0.14em; color: var(--accent);
+    text-transform: uppercase;
+  }
   .book-eyebrow {
     font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em;
     color: var(--accent); text-transform: uppercase; margin-bottom: 1rem;
@@ -152,17 +162,6 @@
     max-width: 54ch; margin-bottom: 2rem;
   }
   .book-description p + p { margin-top: 1em; }
-
-  /* Coming soon band */
-  .coming-soon-band {
-    background: var(--accent-lt); border: 1px solid var(--accent);
-    padding: 0.5rem 1rem; margin-bottom: 1.2rem; display: inline-block;
-  }
-  .coming-soon-band span {
-    font-size: 0.72rem; font-weight: 500;
-    letter-spacing: 0.14em; color: var(--accent);
-    text-transform: uppercase;
-  }
 
   /* Buy buttons */
   .buy-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
@@ -348,8 +347,8 @@
       <div class="coming-soon-band"><span>Coming Soon</span></div>
       <h1 class="book-title-large">Behind The <em>Curtain</em></h1>
       <div class="book-description">
-        <p>A frank look at the machinery behind the scenes — the decisions, the doubts, and the discipline that go into making something worth keeping.</p>
-        <p>Add your full book description here. This is where you tell the reader what the book is about, what it asks of them, and why it exists. Keep it honest. Keep it in the voice of the press.</p>
+        <p>A walk, and a confession. A man who has spent years behind the lines, behind walls and mirrors, in places he was never meant to see. Somewhere along the way he lost the ability to tell what was real, and he cannot say whether the curtain hides him from others, or hides others from him.</p>
+      <p>Wealth and position were supposed to give him control. Now he is not sure whether he was holding the levers, or whether the levers were holding him. This is a restless account from a man no longer content with cash and luxury, whose mind has been crumbling for reasons he cannot name. He writes to make sense of what has happened, and to find the line of truth.</p>
       </div>
       <form class="notify-form" name="notify-behind-the-curtain" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
         <input type="hidden" name="form-name" value="notify-behind-the-curtain">
@@ -360,8 +359,7 @@
       <p id="btcSuccess" style="display:none;font-size:.85rem;color:var(--mid);padding-top:.25rem;">You're on the list.</p>
       <div class="book-meta-line">
         Published by Distillation Press &nbsp;·&nbsp; Vancouver, BC<br>
-        Format: Print / Digital &nbsp;·&nbsp; Status: In progress
-      </div>
+        Format: Print / Digital &nbsp;·&nbsp; Status: In progress</div>
     </div>
   </div>
 </header>
@@ -371,7 +369,7 @@
   <div class="inner">
     <p class="section-label">From the book</p>
     <div class="excerpt-block">
-      <p>Add a passage here — a paragraph or two that earns the reader's attention. Something that shows the voice, the texture, the reason the book exists. This is the first thing they will read that is actually the work itself.</p>
+      <p>I thought the curtain was there to keep me out. It took me years to understand that I was on the inside of it, and that the people on the other side had been looking in at me the whole time.</p>
       <div class="excerpt-attribution">— Behind The Curtain, p. 00</div>
     </div>
   </div>
@@ -382,7 +380,7 @@
   <div class="inner">
     <p class="section-label">On the work</p>
     <div class="pull-quote">
-      <p>Add a quote here — something said about the work, or a line from within it that captures the spirit of the whole.</p>
+      <p>Some of us were never behind the curtain. We were the thing it was hiding.</p>
       <cite>— Name, context or publication</cite>
     </div>
   </div>

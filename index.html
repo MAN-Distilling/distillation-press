@@ -588,6 +588,35 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; }
   }
+
+  /* ── Type scale v2: larger, heavier, more present ── */
+  body { font-weight: 400; font-size: 1.125rem; line-height: 1.7; }
+  .hero-eyebrow { font-size: 1rem; letter-spacing: 0.12em; margin-bottom: 0.75rem; }
+  .hero h1 { font-size: clamp(3rem, 7vw, 5rem); margin-bottom: 1.5rem; }
+  .hero-sub { font-size: 1.3rem; font-weight: 400; line-height: 1.7; max-width: 75%; }
+  .section-label { font-size: 1rem; margin-bottom: 2.5rem; }
+  .book-title { font-size: 1.4rem; }
+  .book-author { font-size: 1rem; }
+  .book-desc { font-size: 1.05rem; font-weight: 400; }
+  .book-cta { font-size: 0.9rem; }
+  .about-body p { font-size: 1.15rem; font-weight: 400; }
+  .mission-block p { font-size: clamp(1.25rem, 2.4vw, 1.5rem); }
+  .method-item h3 { font-size: 1.35rem; }
+  .method-item p { font-size: 1.05rem; font-weight: 400; }
+  .email-inner p { font-size: 1.05rem; font-weight: 400; }
+  @media (max-width: 520px) {
+    body { font-size: 1.1rem; }
+    .hero-eyebrow { font-size: 0.95rem; }
+    .hero h1 { font-size: 2.9rem; }
+    .hero-sub { font-size: 1.15rem; max-width: 100%; }
+    .section-label { font-size: 0.95rem; }
+    .book-title { font-size: 1.3rem; }
+    .book-desc { font-size: 1.05rem; }
+    .book-cta { font-size: 0.95rem; }
+    .about-body p { font-size: 1.1rem; }
+    .method-item p { font-size: 1.05rem; }
+  }
+
 </style>
 </head>
 <body>
@@ -629,7 +658,7 @@
 <header class="hero">
   <div class="hero-inner">
     <p class="hero-eyebrow">Vancouver, BC — Independent Publishing</p>
-    <h1>What the mind has dreamed for <em>centuries,</em> pressed into form.</h1>
+    <h1>Books about <em>methods.</em></h1>
     <p class="hero-sub">Distillation Press exists for one reason: to take what has accumulated in the mind of man across centuries of living, thinking, and failing — and press it through until something pure comes out the other side.</p>
   </div>
 </header>
@@ -681,7 +710,7 @@
         <div class="book-meta">
           <div class="book-title">Behind The Curtain</div>
           <div class="book-author">Distillation Press — Forthcoming</div>
-          <p class="book-desc">A frank look at the machinery behind the scenes — the decisions, the doubts, and the discipline that go into making something worth keeping.</p>
+          <p class="book-desc">A man walks back through years spent behind walls and mirrors, and asks whether the curtain was hiding him, or hiding everyone else from him.</p>
           <a class="book-cta" href="behind-the-curtain.html">Learn more</a>
         </div>
       </article>
@@ -702,7 +731,7 @@
         <div class="book-meta">
           <div class="book-title">The Red Book</div>
           <div class="book-author">Distillation Press — Forthcoming</div>
-          <p class="book-desc">The next work from Distillation Press. In progress. Sign up on the book page to be notified when it arrives.</p>
+          <p class="book-desc">A man who has seen too much watches the fabric of his nation come apart, and asks whether trying to be the change he wants to see will cost him everything.</p>
           <a class="book-cta" href="the-red-book.html">Learn more</a>
         </div>
       </article>
@@ -723,7 +752,7 @@
         <div class="book-meta">
           <div class="book-title">The Open Road</div>
           <div class="book-author">Distillation Press — Forthcoming</div>
-          <p class="book-desc">One trip. Two ways to live it. A choose your own adventure about instinct, presence, and what happens when technology mediates everything.</p>
+          <p class="book-desc">One trip. Two ways to live it. A choose-your-own-adventure about instinct, presence, and what happens when technology stands between you and the road.</p>
           <a class="book-cta" href="the-open-road.html">Learn more</a>
         </div>
       </article>
@@ -744,8 +773,29 @@
         <div class="book-meta">
           <div class="book-title">The Cough</div>
           <div class="book-author">Distillation Press — Forthcoming</div>
-          <p class="book-desc">One cough. The smallest involuntary thing. A story about how the most minute details carry the largest ripples — and the life that changes after.</p>
+          <p class="book-desc">One cough. The smallest involuntary thing. A story about the ember that gets smothered by wet wood, and whether a small flame can survive the society around it.</p>
           <a class="book-cta" href="the-cough.html">Learn more</a>
+        </div>
+      </article>
+
+      <!-- In Conversations with Thomas -->
+      <article class="book-card">
+        <a class="book-cover-link" href="thomas-conversations.html" aria-label="Learn more about In Conversations with Thomas">
+          <div class="book-cover">
+            <div class="cover-art">
+              <div class="cover-art-bg" style="background: linear-gradient(160deg, #5b3a6e 0%, #1e1230 100%);"></div>
+              <div class="cover-mark-ripple"><span></span><span></span><span></span></div>
+              <div class="cover-art-rule"></div>
+              <div class="cover-art-title">In Conversations with Thomas</div>
+              <div class="cover-art-author">Distillation Press</div>
+            </div>
+          </div>
+        </a>
+        <div class="book-meta">
+          <div class="book-title">In Conversations with Thomas</div>
+          <div class="book-author">Distillation Press — Forthcoming</div>
+          <p class="book-desc">Works once deemed too specific for the modern canon, revisited with time, distance and evidence. Does it still hold up, or was it left on the floor for a reason?</p>
+          <a class="book-cta" href="thomas-conversations.html">Learn more</a>
         </div>
       </article>
 

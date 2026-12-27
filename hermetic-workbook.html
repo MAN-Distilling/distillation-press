@@ -210,6 +210,32 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; }
   }
+
+  /* ── Type scale v2: larger, heavier, more present ── */
+  body { font-weight: 400; font-size: 1.125rem; }
+  .nav-back { font-size: 0.9rem; }
+  .section-label { font-size: 1rem; }
+  .book-eyebrow { font-size: 0.95rem; }
+  .book-description { font-size: 1.2rem; }
+  .book-description p { font-weight: 400; }
+  .book-meta-line { font-size: 0.9rem; }
+  .buy-btn { font-size: 0.9rem; }
+  .prose { max-width: 66ch; }
+  .prose p { font-size: 1.15rem; font-weight: 400; color: color-mix(in srgb, var(--ink) 85%, var(--mid)); }
+  .point h3 { font-size: 1.3rem; }
+  .point p { font-size: 1.02rem; font-weight: 400; color: color-mix(in srgb, var(--ink) 80%, var(--mid)); }
+  .principles-list .p-name { font-size: 1.3rem; }
+  .principles-list .p-tool { font-size: 1.05rem; font-weight: 400; color: color-mix(in srgb, var(--ink) 80%, var(--mid)); }
+  .pull-quote p { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
+  .review-text { font-size: 1.1rem; }
+  @media (max-width: 520px) {
+    body { font-size: 1.1rem; }
+    .prose p { font-size: 1.1rem; }
+    .book-description p { font-size: 1.15rem; }
+    .principles-list .p-tool { font-size: 1.05rem; }
+    .point p { font-size: 1.05rem; }
+  }
+
 </style>
 </head>
 <body>
